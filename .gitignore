@@ -1,0 +1,23 @@
+# Dataset and Checkpoints
+data/
+*.safetensors
+*.bin
+*.pt
+*.pth
+checkpoints/
+runs/
+wandb/
+
+# Tokenizer Output
+*.json
+
+# Python Virtual Environment
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
